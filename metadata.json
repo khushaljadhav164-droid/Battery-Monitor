@@ -1,0 +1,6 @@
+{
+  "name": "Battery Monitor",
+  "description": "Professional real-time battery health protective companion, alerts, and charging speed analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
